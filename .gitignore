@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+watch-history.json
+recap*.html
